@@ -109,6 +109,7 @@ Revenue	The Thai Chicken Pizza	$43,434.25
 Quantity sold	The Classic Deluxe Pizza	2,453
 Total orders	The Classic Deluxe Pizza	2,329
 The Brie Carre Pizza was the lowest-performing product across all three metrics, generating $11,588.50 in revenue, selling 490 pizzas, and appearing in 480 orders.
+
 Business Recommendations
 Based on the analysis. The key recommendations for the business should be to:
 	Optimize staffing during peak periods: Increasing staff availability on Fridays and during peak lunch and dinner hours can help accommodate higher customer demand.
